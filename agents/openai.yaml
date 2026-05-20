@@ -1,0 +1,4 @@
+interface:
+  display_name: "Icon"
+  short_description: "按本地图标规范完成设计、评审、命名、导出与入库准备"
+  default_prompt: "使用 $icon 按本地图标绘制、命名和导出规范评审这个 SVG 图标。"
